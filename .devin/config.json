@@ -5,6 +5,12 @@
       "url": "https://github.com/rescheme/skills.git",
       "path": "plugins/paper-remote",
       "sha": "3b7559b0947633f9a413bdec2a67197004c72599"
+    },
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/rescheme/devin-plugins.git",
+      "path": "plugins/dokploy-rescheme",
+      "sha": "ef9ff1764909a8f9a6634ab925195031216d8452"
     }
   ]
 }
